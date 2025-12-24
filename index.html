@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Azure DevOps Taskboard UI</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="">
+      <nav class="container-fluid row py-4 navbar-dark bg-dark px-3">
+        <span class="col-12 col-md-2 text-center fs-3 mb-2 fw-bold navbar-brand"
+          >Azure DevOps</span
+        >
+        <div class="col-12 col-md-10 text-white m-auto d-flex gap-3">
+          <span>fabrikam &nbsp; /</span>
+          <span>fabrikam fiber &nbsp;/</span>
+          <span>records &nbsp;/</span>
+          <span>sprint &nbsp;/</span>
+        </div>
+        <button
+          class="btn my-3 btn-outline-light d-md-none me-2"
+          data-bs-toggle="collapse"
+          data-bs-target="#mobileSidebar"
+        >
+          <i class="bi bi-list"></i>
+        </button>
+      </nav>
+    </header>
+
+    <div class="container-fluid">
+      <div class="row">
+        <aside
+          id="mobileSidebar"
+          class="collapse col-md-2 text-center text-md-start sidebar col-12 d-md-block"
+        >
+          <div class="fw-bold mb-3">
+            <i class="bi bi-person-circle"></i>&nbsp; Fabrikam Fiber
+            <span class="fw-bold">></span>
+          </div>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <i class="bi bi-house"></i> &nbsp; Overview
+            </li>
+            <li class="nav-item"><i class="bi bi-kanban"></i> &nbsp; Boards</li>
+            <li class="nav-item active">
+              <i class="bi bi-clock-history"></i> &nbsp; Sprints
+            </li>
+            <li class="nav-item">
+              <i class="bi bi-list-task"></i> &nbsp; Backlogs
+            </li>
+            <li class="nav-item">
+              <i class="bi bi-funnel"></i> &nbsp; Queries
+            </li>
+            <li class="nav-item"><i class="bi bi-search"></i> &nbsp; Plans</li>
+          </ul>
+        </aside>
+
+        <main class="col-md-10 p-3">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <div>
+              <strong>Fabrikam Fiber Team</strong>
+              <i class="bi bi-star ms-1"></i>
+            </div>
+            <small class="text-muted">
+              June 11 – June 29 · 10 work days remaining
+            </small>
+          </div>
+
+          <div class="d-flex align-items-center border-bottom mb-2">
+            <span class="tab active">Taskboard</span>
+            <span class="tab">Backlog</span>
+            <span class="tab">Capacity</span>
+
+            <button class="btn btn-sm btn-outline-secondary ms-3">
+              + New Work Item
+            </button>
+
+            <div class="ms-auto">
+              <span class="badge bg-light text-dark">Sprint 1</span>
+              <i class="bi bi-gear ms-2"></i>
+            </div>
+          </div>
+
+          <div class="row mt-2 g-2">
+            <div class="col-12 col-md-4">
+              <div
+                class="bg-light p-2 border fw-semibold"
+                data-bs-toggle="collapse"
+                data-bs-target="#todoCollapse"
+              >
+                <i class="bi bi-caret-down-fill me-2"></i>
+                To Do
+              </div>
+
+              <div class="collapse show" id="todoCollapse">
+                <div class="task-card mt-2">Task 1 – Login UI</div>
+                <div class="task-card mt-2">Task 2 – Signup UI</div>
+                <div class="task-card mt-2">Task 3 – Forgot Password</div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <div
+                class="bg-light p-2 border fw-semibold"
+                data-bs-toggle="collapse"
+                data-bs-target="#progressCollapse"
+              >
+                <i class="bi bi-caret-down-fill me-2"></i>
+                In Progress
+              </div>
+
+              <div class="collapse show" id="progressCollapse">
+                <div class="task-card mt-2">API Integration</div>
+                <div class="task-card mt-2">Form Validation</div>
+                <div class="task-card mt-2">Auth Logic</div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <div
+                class="bg-light p-2 border fw-semibold"
+                data-bs-toggle="collapse"
+                data-bs-target="#doneCollapse"
+              >
+                <i class="bi bi-caret-down-fill me-2"></i>
+                Done
+              </div>
+
+              <div class="collapse show" id="doneCollapse">
+                <div class="task-card mt-2">Project Setup</div>
+                <div class="task-card mt-2">Repo Created</div>
+                <div class="task-card mt-2">CI Configured</div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
